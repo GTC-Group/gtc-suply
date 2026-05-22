@@ -1,0 +1,16 @@
+/* ═══════════════════════════════════════════════════════════
+   GTC Software — Global CSS Index
+   Import all style modules in correct order
+   ═══════════════════════════════════════════════════════════ */
+
+@import './variables.css';
+@import './reset.css';
+@import './typography.css';
+@import './glass.css';
+@import './animations.css';
+
+/* Utility for horizontal filter bars to override default input margins */
+.filter-bar .input-group,
+.filter-bar .select-group {
+  margin-bottom: 0 !important;
+}

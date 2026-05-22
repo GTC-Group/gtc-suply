@@ -1,0 +1,42 @@
+.config-gerais-page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.config-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  max-width: 800px;
+}
+
+.config-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.config-section h4 {
+  font-family: var(--font-display);
+  font-size: var(--text-lg);
+  color: var(--color-primary);
+  margin-bottom: var(--space-2);
+}
+
+.config-description {
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+  margin-bottom: var(--space-4);
+  line-height: 1.5;
+}
+
+.config-field-group {
+  max-width: 400px;
+}
+
+.config-footer {
+  display: flex;
+  justify-content: flex-end;
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--color-border);
+}

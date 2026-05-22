@@ -1,0 +1,214 @@
+.login-container {
+  display: flex;
+  width: 1000px;
+  max-width: 95vw;
+  height: 600px;
+  max-height: 90vh;
+  border-radius: var(--radius-2xl);
+  overflow: hidden;
+  box-shadow: 0 32px 64px rgba(0, 0, 0, 0.4),
+    inset 0 1px 0 rgba(255, 255, 255, 0.1);
+  background: var(--glass-bg);
+  backdrop-filter: blur(24px) saturate(1.2);
+  -webkit-backdrop-filter: blur(24px) saturate(1.2);
+  position: relative;
+}
+
+/* Lado esquerdo: Formulário */
+.login-form-side {
+  flex: 1;
+  padding: var(--space-10) var(--space-12);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  /* background-color removido para assumir o glass do container */
+  color: rgba(255, 255, 255, 0.95);
+}
+
+.login-header-overlay {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 140px;
+  height: auto;
+  transform: translate(-10%, -50%);
+  /* Deslocado para a direita para centralizar o T na linha */
+  z-index: 10;
+  pointer-events: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+}
+
+.login-header-title {
+  text-align: center;
+  margin-bottom: var(--space-8);
+}
+
+.login-header {
+  text-align: center;
+  margin-bottom: var(--space-8);
+}
+
+.login-logo {
+  display: flex;
+  justify-content: center;
+  margin-bottom: var(--space-4);
+}
+
+.login-logo img {
+  width: 140px;
+  height: auto;
+  filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.1));
+}
+
+.login-brand {
+  font-family: var(--font-display);
+  font-size: var(--text-3xl);
+  font-weight: var(--font-bold);
+  color: rgba(255, 255, 255, 0.95);
+  letter-spacing: -0.02em;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  max-width: 280px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+/* Lado direito: Imagem da Cadeira */
+.login-image-side {
+  flex: 1;
+  background-image: url('/foto_cadeira.png');
+  /* fallback pra png, tentarei sem formato se quebrar */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+}
+
+/* Efeito overlay leve na foto caso precise de contraste na borda (opcional) */
+.login-image-side::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(to left, transparent 80%, rgba(0, 0, 0, 0.05));
+  pointer-events: none;
+}
+
+/* Cores dos inputs para o fundo glass */
+.login-form-side .input-field {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: rgba(255, 255, 255, 0.95);
+}
+
+.login-form-side .input-field:focus {
+  background: rgba(255, 255, 255, 0.12);
+  border-color: rgba(255, 255, 255, 0.3);
+  box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.06);
+}
+
+.login-form-side .input-label {
+  color: rgba(255, 255, 255, 0.45);
+}
+
+.login-form-side .input-label-float,
+.login-form-side .input-field:focus+.input-label,
+.login-form-side .input-field:not(:placeholder-shown)+.input-label {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.login-form-side .input-highlight {
+  background: var(--primary);
+}
+
+/* Erros, Botões e Links */
+.login-error {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-3) var(--space-4);
+  background: rgba(239, 68, 68, 0.1);
+  border: 1px solid rgba(239, 68, 68, 0.3);
+  border-radius: var(--radius-md);
+  color: #b91c1c;
+  font-size: var(--text-sm);
+  margin-bottom: var(--space-4);
+}
+
+.login-forgot {
+  display: block;
+  text-align: center;
+  margin-top: var(--space-4);
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+  transition: color var(--transition-fast);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.login-forgot:hover {
+  color: var(--primary);
+  text-decoration: underline;
+}
+
+.login-footer {
+  position: absolute;
+  bottom: var(--space-8);
+  left: 0;
+  right: 0;
+  text-align: center;
+  font-size: var(--text-xs);
+  color: rgba(255, 255, 255, 0.25);
+  pointer-events: none;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  \.login-container {
+    display: flex;
+    width: 1000px;
+    max-width: 95vw;
+    height: 600px;
+    max-height: 90vh;
+    border-radius: var(--radius-2xl);
+    overflow: hidden;
+    box-shadow: 0 32px 64px rgba(0, 0, 0, 0.4),
+      inset 0 1px 0 rgba(255, 255, 255, 0.1);
+    background: var(--glass-bg);
+    backdrop-filter: blur(24px) saturate(1.2);
+    -webkit-backdrop-filter: blur(24px) saturate(1.2);
+    position: relative;
+  }
+
+  .login-image-side {
+    display: none;
+    /* Esconde a imagem no mobile para focar no login */
+  }
+
+  \.login-form-side {
+    flex: 1;
+    padding: var(--space-10) var(--space-12);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+    /* background-color removido para assumir o glass do container */
+    color: rgba(255, 255, 255, 0.95);
+  }
+}

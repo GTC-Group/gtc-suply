@@ -1,0 +1,112 @@
+.usuarios-page {
+  /* Default page styles from AppLayout */
+}
+
+.usuarios-header {
+  margin-bottom: var(--space-6);
+}
+
+.usuarios-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.usuario-card {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  padding: var(--space-5);
+  cursor: pointer;
+  transition: all var(--transition-base);
+}
+
+.usuario-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--glass-shadow-lg);
+}
+
+.usuario-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-full);
+  background: rgba(0, 44, 73, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--text-lg);
+  font-weight: var(--font-bold);
+  color: var(--color-primary);
+  flex-shrink: 0;
+  overflow: hidden;
+}
+
+.usuario-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.usuario-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.usuario-name {
+  font-size: var(--text-base);
+  font-weight: var(--font-semibold);
+  color: var(--color-text-primary);
+  margin-bottom: var(--space-1);
+}
+
+.usuario-email {
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+}
+
+.usuario-meta {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin-top: var(--space-2);
+}
+
+.usuario-role {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 2px 8px;
+  border-radius: var(--radius-full);
+  font-weight: var(--font-semibold);
+}
+
+.role-master {
+  background: rgba(139, 92, 246, 0.1);
+  color: #8b5cf6;
+}
+
+.role-admin {
+  background: rgba(59, 130, 246, 0.1);
+  color: #3b82f6;
+}
+
+.role-user {
+  background: rgba(100, 116, 139, 0.1);
+  color: #64748b;
+}
+
+.usuario-status {
+  margin-left: auto;
+}
+
+@media (max-width: 640px) {
+  .usuario-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .usuario-status {
+    margin-left: 0;
+    margin-top: var(--space-2);
+  }
+}

@@ -1,0 +1,27 @@
+.indicadores-page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.indicadores-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+}
+
+.text-highlight-green {
+  color: var(--color-success);
+  font-weight: var(--font-bold);
+  background: rgba(16, 185, 129, 0.1);
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.gtc-table-container {
+  overflow-x: auto;
+}
+
+/* Specific table adjustments for analytical data */
+.gtc-table td {
+  vertical-align: middle;
+}

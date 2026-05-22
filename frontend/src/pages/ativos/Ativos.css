@@ -1,0 +1,133 @@
+.ativos-container {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+  height: 100%;
+}
+
+.ativos-header {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.ativos-title {
+  font-family: var(--font-display);
+  font-size: var(--text-2xl);
+  color: var(--color-primary);
+  margin: 0;
+}
+
+.ativos-subtitle {
+  color: var(--color-text-secondary);
+  margin: 0;
+}
+
+/* Tabs */
+.ativos-tabs {
+  display: flex;
+  gap: var(--space-2);
+  border-bottom: var(--glass-border);
+  padding-bottom: var(--space-2);
+  overflow-x: auto;
+}
+
+.ativos-tab {
+  padding: var(--space-2) var(--space-4);
+  color: var(--color-text-secondary);
+  text-decoration: none;
+  font-weight: 500;
+  border-radius: var(--radius-md);
+  transition: all var(--transition-fast);
+  white-space: nowrap;
+}
+
+.ativos-tab:hover {
+  background: var(--glass-bg);
+  color: var(--color-primary);
+}
+
+.ativos-tab.active {
+  background: var(--color-primary);
+  color: #fff;
+  box-shadow: var(--glass-shadow);
+}
+
+.ativos-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background: var(--color-bg-card);
+  border: var(--glass-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-6);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  box-shadow: var(--glass-shadow);
+  overflow-y: auto;
+}
+
+/* Formulário e Modais (Reaproveitando o estilo Liquid Glass) */
+.ativos-form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: var(--space-4);
+  margin-bottom: var(--space-4);
+}
+
+.ativos-form-grid.cols-2 {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.ativos-form-grid.cols-3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+@media (max-width: 768px) {
+  .ativos-form-grid.cols-2,
+  .ativos-form-grid.cols-3 {
+    grid-template-columns: 1fr;
+  }
+}
+
+.ativos-section-label {
+  font-size: 14px;
+  font-weight: bold;
+  color: var(--color-primary);
+  margin-bottom: var(--space-2);
+  margin-top: var(--space-4);
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 4px;
+}
+
+.ativos-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--space-3);
+  margin-top: var(--space-6);
+  padding-top: var(--space-4);
+  border-top: var(--glass-border);
+}
+
+/* Manutenções Sub-Tabs */
+.manutencoes-subtabs {
+  display: flex;
+  gap: var(--space-2);
+  margin-bottom: var(--space-6);
+}
+
+.manutencao-subtab {
+  padding: var(--space-2) var(--space-4);
+  background: transparent;
+  border: 1px solid var(--color-primary);
+  color: var(--color-primary);
+  border-radius: var(--radius-full);
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.manutencao-subtab.active {
+  background: var(--color-primary);
+  color: #fff;
+}

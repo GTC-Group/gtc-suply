@@ -1,0 +1,58 @@
+.relatorios-filters {
+  padding: var(--space-5) var(--space-6);
+  margin-bottom: var(--space-6);
+}
+
+.relatorios-filters-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: var(--space-4);
+  align-items: end;
+}
+
+.relatorios-filters-row + .relatorios-filters-row {
+  margin-top: var(--space-4);
+}
+
+.relatorios-filters-actions {
+  display: flex;
+  align-items: flex-end;
+  padding-bottom: var(--space-5);
+}
+
+.relatorios-results {
+  margin-top: var(--space-4);
+}
+
+.relatorios-summary {
+  padding: var(--space-3) var(--space-5);
+  margin-bottom: var(--space-4);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.relatorios-count {
+  font-size: var(--text-sm);
+  font-weight: var(--font-semibold);
+  color: var(--color-text-secondary);
+}
+
+.relatorios-empty {
+  padding: var(--space-12);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-3);
+  color: var(--color-text-muted);
+}
+
+.relatorios-empty-icon {
+  font-size: 48px;
+  opacity: 0.5;
+}
+
+.relatorios-empty p {
+  font-size: var(--text-sm);
+}

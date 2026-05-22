@@ -1,0 +1,282 @@
+.mov-filter-bar { display: flex; gap: var(--space-3); margin-bottom: var(--space-5); flex-wrap: wrap; }
+
+/* ── Modal Form Layouts ─────────────────────────────── */
+.mov-form-section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.mov-form-grid {
+  display: grid;
+  gap: var(--space-4);
+  align-items: flex-start;
+}
+
+.mov-form-grid.cols-2 { grid-template-columns: 1fr 1fr; }
+.mov-form-grid.cols-3 { grid-template-columns: 1fr 1fr 1fr; }
+.mov-form-grid.cols-4 { grid-template-columns: 1fr 1fr 1fr 1fr; }
+.mov-form-grid.cols-2-1 { grid-template-columns: 2fr 1fr; }
+.mov-form-grid.cols-1-2 { grid-template-columns: 1fr 2fr; }
+
+.mov-form-grid .input-group,
+.mov-form-grid .select-group,
+.mov-cart-add-row .input-group,
+.mov-cart-add-row .select-group {
+  margin-bottom: 0;
+}
+
+.mov-section-label {
+  font-size: var(--text-sm);
+  font-weight: var(--font-semibold);
+  color: var(--color-primary);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding-bottom: var(--space-2);
+  border-bottom: 1px solid var(--color-divider);
+  margin-bottom: var(--space-1);
+}
+
+/* ── Cart / Items Section ───────────────────────────── */
+.mov-cart-section {
+  margin-top: var(--space-5);
+  border-top: 2px solid var(--color-divider);
+  padding-top: var(--space-5);
+}
+
+.mov-cart-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-4);
+}
+
+.mov-cart-header h4 {
+  font-size: var(--text-md);
+  font-weight: var(--font-semibold);
+  color: var(--color-text-primary);
+  margin: 0;
+}
+
+.mov-cart-add-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  align-items: flex-start;
+  margin-bottom: var(--space-4);
+  padding: var(--space-4);
+  background: rgba(0, 44, 73, 0.02);
+  border-radius: var(--radius-md);
+  border: 1px dashed var(--color-border);
+}
+
+.mov-cart-add-row > * {
+  flex: 1 1 140px;
+}
+
+.mov-cart-add-row > :first-child {
+  flex: 2 1 200px;
+}
+
+.mov-cart-add-row > .input-group:last-child {
+  flex: 0 0 auto;
+}
+
+.mov-lote-info {
+  font-size: var(--text-xs);
+  color: var(--color-text-secondary);
+  padding: var(--space-1) 0;
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+}
+
+.mov-lote-info .badge-saldo {
+  background: var(--color-info-light);
+  color: var(--color-info);
+  padding: 2px 8px;
+  border-radius: var(--radius-sm);
+  font-weight: var(--font-semibold);
+}
+
+/* ── Últimas Saídas (Devolução) ─────────────────────── */
+.mov-historico-box {
+  margin-bottom: var(--space-4);
+  padding: var(--space-4);
+  background: rgba(0, 44, 73, 0.02);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+}
+
+.mov-historico-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--space-3);
+}
+
+.mov-historico-header h5 {
+  margin: 0;
+  font-size: var(--text-sm);
+  font-weight: var(--font-semibold);
+  color: var(--color-text-primary);
+}
+
+/* ── Cart Table ─────────────────────────────────────── */
+.mov-cart-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: var(--text-sm);
+}
+
+.mov-cart-table th {
+  padding: var(--space-2) var(--space-3);
+  text-align: left;
+  font-weight: var(--font-semibold);
+  color: var(--color-text-secondary);
+  font-size: var(--text-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  border-bottom: 1px solid var(--color-divider);
+}
+
+.mov-cart-table td {
+  padding: var(--space-2) var(--space-3);
+  border-bottom: 1px solid var(--color-divider);
+  color: var(--color-text-primary);
+}
+
+.mov-cart-table tr:last-child td {
+  border-bottom: none;
+}
+
+.mov-cart-remove {
+  color: var(--color-danger);
+  cursor: pointer;
+  background: none;
+  border: none;
+  font-size: var(--text-sm);
+  padding: var(--space-1) var(--space-2);
+  border-radius: var(--radius-sm);
+  transition: background var(--transition-fast);
+}
+
+.mov-cart-remove:hover {
+  background: var(--color-danger-light);
+}
+
+/* ── NF Checkbox ────────────────────────────────────── */
+.mov-checkbox-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-2) 0;
+}
+
+.mov-checkbox-row input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--color-primary);
+  cursor: pointer;
+}
+
+.mov-checkbox-row label {
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+  cursor: pointer;
+  user-select: none;
+}
+
+/* ── Lote Radio Buttons ─────────────────────────────── */
+.mov-lote-toggle {
+  display: flex;
+  gap: var(--space-2);
+  margin-bottom: var(--space-2);
+}
+
+.mov-lote-toggle button {
+  flex: 1;
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--color-text-secondary);
+  font-size: var(--text-sm);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.mov-lote-toggle button.active {
+  background: var(--color-primary);
+  color: var(--color-text-inverse);
+  border-color: var(--color-primary);
+}
+
+/* ── Pending Badge ──────────────────────────────────── */
+.mov-pending-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 6px;
+  font-size: 11px;
+  font-weight: var(--font-bold);
+  color: #fff;
+  background: var(--color-warning);
+  border-radius: var(--radius-full);
+  margin-left: var(--space-2);
+  animation: pulse-badge 2s ease-in-out infinite;
+}
+
+@keyframes pulse-badge {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.15); }
+}
+
+/* ── Detail Modal ───────────────────────────────────── */
+.mov-detail-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-3);
+  margin-bottom: var(--space-5);
+}
+
+.mov-detail-item {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.mov-detail-label {
+  font-size: var(--text-xs);
+  color: var(--color-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.mov-detail-value {
+  font-size: var(--text-base);
+  color: var(--color-text-primary);
+  font-weight: var(--font-medium);
+}
+
+/* ── Responsive ─────────────────────────────────────── */
+@media (max-width: 768px) {
+  .mov-form-grid.cols-2,
+  .mov-form-grid.cols-3,
+  .mov-form-grid.cols-4 {
+    grid-template-columns: 1fr;
+  }
+  
+  .mov-cart-add-row.cols-5,
+  .mov-cart-add-row.cols-6,
+  .mov-cart-add-row.cols-4 {
+    grid-template-columns: 1fr;
+  }
+  
+  .mov-detail-grid {
+    grid-template-columns: 1fr;
+  }
+}

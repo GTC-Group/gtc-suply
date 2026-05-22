@@ -1,0 +1,105 @@
+/* ═══════════════════════════════════════════════════════════
+   Input Component Styles — Float Label Pattern
+   ═══════════════════════════════════════════════════════════ */
+
+.input-group {
+  position: relative;
+  margin-bottom: var(--space-5);
+}
+
+.input-wrapper {
+  position: relative;
+}
+
+.input-field {
+  width: 100%;
+  padding: 30px 16px 10px; /* Extra top padding to clear the floating label */
+  font-size: var(--text-base);
+  color: var(--color-text-primary);
+  outline: none;
+  min-height: 64px;
+}
+
+.input-label {
+  position: absolute;
+  left: var(--space-4);
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: var(--text-base);
+  color: var(--color-text-muted);
+  pointer-events: none;
+  transition: all var(--transition-base);
+  transform-origin: left center;
+}
+
+.input-label-float,
+.input-field:focus + .input-label,
+.input-field:not(:placeholder-shown) + .input-label {
+  top: 12px;
+  transform: translateY(0) scale(0.75);
+  color: var(--color-primary);
+  font-weight: var(--font-medium);
+}
+
+.input-highlight {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 0;
+  height: 2px;
+  background: var(--color-primary);
+  transition: all var(--transition-smooth);
+  transform: translateX(-50%);
+  border-radius: 1px;
+}
+
+.input-field:focus ~ .input-highlight {
+  width: 100%;
+}
+
+/* ── Error State ─────────────────────────────────────────── */
+.input-error .input-field {
+  border-color: var(--color-danger);
+}
+
+.input-error .input-label {
+  color: var(--color-danger);
+}
+
+.input-error .input-highlight {
+  background: var(--color-danger);
+}
+
+.input-error-text {
+  display: block;
+  margin-top: var(--space-1);
+  padding-left: var(--space-4);
+  font-size: var(--text-xs);
+  color: var(--color-danger);
+  animation: fadeInDown 200ms ease both;
+}
+
+/* ── File Input State ────────────────────────────────────── */
+.input-field[type="file"] {
+  cursor: pointer;
+}
+
+.input-field[type="file"]::file-selector-button {
+  margin-right: var(--space-4);
+  padding: var(--space-2) var(--space-4);
+  background: var(--color-primary);
+  color: #fff;
+  border: none;
+  border-radius: var(--radius-sm);
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.input-field[type="file"]::file-selector-button:hover {
+  filter: brightness(1.2);
+  box-shadow: 0 4px 12px rgba(0, 44, 73, 0.2);
+}
+

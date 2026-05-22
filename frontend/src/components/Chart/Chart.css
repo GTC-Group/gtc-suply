@@ -1,0 +1,66 @@
+.chart-container {
+  position: relative;
+  width: 100%;
+}
+
+.chart-title {
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  font-weight: var(--font-semibold);
+  color: var(--color-text-primary);
+  margin-bottom: var(--space-4);
+}
+
+.chart-canvas {
+  width: 100%;
+  display: block;
+  cursor: crosshair;
+}
+
+.chart-empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-text-muted);
+  font-size: var(--text-sm);
+  border: 1px dashed var(--color-border);
+  border-radius: var(--radius-md);
+}
+
+.chart-tooltip {
+  position: absolute;
+  pointer-events: none;
+  background: var(--color-primary);
+  color: white;
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-sm);
+  font-size: var(--text-xs);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  transform: translateX(-50%);
+  box-shadow: 0 4px 12px rgba(0, 44, 73, 0.3);
+  z-index: 10;
+  white-space: nowrap;
+}
+
+.chart-tooltip::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 50%;
+  transform: translateX(-50%);
+  border: 4px solid transparent;
+  border-top-color: var(--color-primary);
+}
+
+.chart-tooltip-label {
+  font-weight: var(--font-normal);
+  opacity: 0.7;
+}
+
+.chart-tooltip-value {
+  font-weight: var(--font-bold);
+  font-size: var(--text-sm);
+}

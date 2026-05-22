@@ -1,0 +1,127 @@
+.produtos-page {
+  /* Default page styles from AppLayout */
+}
+
+.produtos-filters {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  margin-bottom: var(--space-6);
+  padding: var(--space-4) var(--space-5);
+}
+
+.produtos-search {
+  flex: 1;
+  max-width: 400px;
+  position: relative;
+}
+
+.produtos-search input {
+  width: 100%;
+  padding-left: 40px;
+}
+
+.produtos-search-icon {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--color-text-muted);
+  font-size: 16px;
+  pointer-events: none;
+}
+
+.produtos-actions {
+  display: flex;
+  gap: var(--space-3);
+}
+
+.produto-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-4);
+}
+
+.produto-form-full {
+  grid-column: 1 / -1;
+}
+
+.produto-form-section {
+  grid-column: 1 / -1;
+  margin-top: var(--space-4);
+  margin-bottom: var(--space-2);
+  padding-bottom: var(--space-2);
+  border-bottom: 1px solid var(--color-divider);
+  font-size: var(--text-sm);
+  font-weight: var(--font-semibold);
+  color: var(--color-primary);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.produto-toggles {
+  display: flex;
+  gap: var(--space-6);
+  margin-top: var(--space-4);
+}
+
+.produto-toggle {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  cursor: pointer;
+  user-select: none;
+}
+
+.produto-toggle input[type="checkbox"] {
+  appearance: none;
+  width: 36px;
+  height: 20px;
+  background: rgba(0, 44, 73, 0.12);
+  border-radius: 10px;
+  position: relative;
+  cursor: pointer;
+  transition: background var(--transition-base);
+}
+
+.produto-toggle input[type="checkbox"]::after {
+  content: '';
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 16px;
+  height: 16px;
+  background: white;
+  border-radius: 50%;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.2);
+  transition: transform var(--transition-base);
+}
+
+.produto-toggle input[type="checkbox"]:checked {
+  background: var(--color-primary);
+}
+
+.produto-toggle input[type="checkbox"]:checked::after {
+  transform: translateX(16px);
+}
+
+.produto-toggle-label {
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+}
+
+@media (max-width: 768px) {
+  .produtos-filters {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .produtos-search {
+    max-width: none;
+  }
+
+  .produto-form-grid {
+    grid-template-columns: 1fr;
+  }
+}
